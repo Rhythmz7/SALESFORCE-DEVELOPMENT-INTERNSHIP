@@ -1,4 +1,4 @@
-# Project Proposal: Restaurant Order Management System
+# Project Proposal: Cuisino — Restaurant Order Management System
 
 - **Submitted By:** Pratham Zodape
 - **Program & Batch:** SURE ProEd (SURE Trust) — Salesforce Administration & Development Internship (G3 Salesforce)
@@ -8,13 +8,13 @@
 - **Project Allotted Date:** November 26, 2026
 - **Proposal Submission Date:** December 22, 2026
 - **Target Final Submission:** January 6–7, 2027
-- **Status:** Proposal & Technical Design — Ready for Implementation
+- **Status:** Proposal Submitted (Pending Approval) — Ready for Implementation
 
 ---
 
 ## 1. Problem Statement & Business Objective
 
-Restaurants handling dine-in, takeaway, and online orders often deal with fragmented operations—double-booked tables, delayed payment tracking, inconsistent delivery updates, and limited visibility into daily sales and top-selling items. The objective of this project is to build an end-to-end **Restaurant Order Management System** on the Salesforce Platform that centralises Restaurants, Customers, Menu Items, Orders, Tables, Chefs, Payments, and Deliveries with role-based security, declarative automation, custom Apex logic, Lightning Web Components (LWCs), and reporting dashboards.
+Restaurants handling dine-in, takeaway, and online orders often deal with fragmented operations—double-booked tables, delayed payment tracking, inconsistent delivery updates, and limited visibility into daily sales and top-selling items. The objective of this project is to build **Cuisino**, an end-to-end **Restaurant Order Management System** on the Salesforce Platform that centralises Restaurants, Customers, Menu Items, Orders, Tables, Chefs, Payments, and Deliveries with role-based security, declarative automation, custom Apex logic, Lightning Web Components (LWCs), and reporting dashboards.
 
 ---
 
