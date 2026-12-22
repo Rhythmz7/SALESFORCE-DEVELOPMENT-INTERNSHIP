@@ -4,40 +4,26 @@
 **Program:** SURE ProEd (SURE Trust) — G3 Salesforce Internship  
 **Assigned By:** Sriram, Salesforce Trainer (Anusri Talent Solutions)  
 **Project Allotted:** November 26, 2026  
+**Target Submission:** January 6–7, 2027  
 **Repository:** https://github.com/Rhythmz7/SALESFORCE-DEVELOPMENT-INTERNSHIP  
-**Status:** Phase 1 (Requirements & Design) Complete — Active Build Sprint (Dec 22–31, 2026)
+**Status:** Proposal & Architecture Defined — Implementation Planned
 
 ## Objective
-End-to-end Salesforce application managing Restaurants, Customers, Menu Items, Orders, Tables, Chefs, Payments, and Deliveries with role-based security, Flows, Apex automation, Lightning Web Components, and operational analytics.
+Build an end-to-end Salesforce application to manage Restaurants, Customers, Menu Items, Orders, Tables, Chefs, Payments, and Deliveries using declarative configuration, role-based security, Flows, Apex automation, Lightning Web Components, and operational analytics.
 
-## Planned Architecture
-- **Standard Objects:** `Account` (Restaurant), `Contact` (Customer)
-- **Custom Objects:** `Chef__c`, `Menu_Item__c`, `Table__c`, `Order__c`, `Order_Item__c` (junction), `Payment__c`, `Delivery__c`
-- **Record Types:** `Order__c` (Dine-In, Takeaway, Online); `Payment__c` (Cash Payment, Digital Payment)
-- **Validation & Data Integrity:** Price > 0, Amount > 0, Order Date not in future, Delivery Date >= Order Date, Unique Table Number, Trigger check preventing duplicate active table orders
-- **Security:** OWD Private; 5-level Role Hierarchy (Admin to Delivery Executive); 5 Profiles
-- **Flows:** 2 Screen Flows, 3 Record-Triggered Flows, 3 Scheduled-Triggered Flows
-- **Apex:** Bulkified `OrderTrigger` + Handler, `DailySalesReportBatch`, 2 Schedulable classes, Unit Tests (target >=85% coverage)
-- **LWC Components:** `restaurantDashboard`, `orderManagement`, `paymentComponent`, `deliveryComponent`
-- **Analytics:** 6 Reports and 1 Dashboard (6 KPI/chart widgets)
+## Project Modules & Technical Scope
+- **Data Model & Relationships:** Standard objects `Account` (Restaurant) and `Contact` (Customer); custom objects `Chef__c`, `Menu_Item__c`, `Table__c`, `Order__c`, `Order_Item__c` (junction), `Payment__c`, and `Delivery__c` with all required 1:M relationships.
+- **Validation Rules & Record Types:** Price > 0, Amount > 0, Order Date not in the future, Delivery Date not earlier than Order Date, unique Table Number flag, Apex duplicate active table order check, `Order__c` Record Types (`Dine-In`, `Takeaway`, `Online`), and `Payment__c` Record Types (`Cash Payment`, `Digital Payment`).
+- **Security & Access Control:** OWD set to Private; 5-level Role Hierarchy (`Admin` to `Delivery Executive`); 5 Profiles (`System Administrator`, `Restaurant Manager`, `Cashier`, `Chef`, `Delivery User`).
+- **Automation (Flows):** 2 Screen Flows (*Create Customer Order*, *Process Payment*), 3 Record-Triggered Flows (initial status, payment completion, delivery-to-order status sync), and 3 Scheduled-Triggered Flows (daily order summary, delayed delivery alerts, manager sales summary).
+- **Apex Development & Testing:** Bulkified `OrderTrigger` and handler class, `DailySalesReportBatch` (Batch Apex), 2 Schedulable Apex classes (order confirmations and delivery reminders), and unit test classes (targeting ≥85% coverage).
+- **Lightning Web Components (LWCs):** `restaurantDashboard`, `orderManagement`, `paymentComponent`, and `deliveryComponent`.
+- **Reports & Dashboards:** 6 reports (Daily Orders, Sales, Menu Item Sales, Payment, Delivery, Customer Order) and 1 dashboard with 6 widgets (Total Orders, Total Customers, Daily Revenue, Pending Orders, Completed Deliveries, Top Selling Menu Items).
 
 ## Key Assumptions
-1. API names use Salesforce `__c` syntax and reuse standard `Name` fields where appropriate.
-2. `Order_Item__c` is added as a junction object between `Order__c` and `Menu_Item__c` to enable accurate order totals and item-level sales reports.
-3. Missing lookup fields (`Table__c` and `Restaurant__c` on `Order__c`; `Chef__c` on `Menu_Item__c`) are added to complete all specified relationships.
-4. Table uniqueness uses the field-level Unique flag, and duplicate active table orders are blocked via Apex Trigger (cross-record logic).
+1. API names use Salesforce's standard `__c` suffix and reuse built-in `Name` fields where appropriate.
+2. `Order_Item__c` is included as a junction object between `Order__c` and `Menu_Item__c` to support multiple items per order, accurate total roll-ups, and item-level sales reporting.
+3. Missing lookup fields (`Table__c` and `Restaurant__c` on `Order__c`; `Chef__c` on `Menu_Item__c`) are added to complete every specified relationship.
+4. Table number uniqueness uses the field-level Unique constraint, while duplicate active table order checks run inside the `Order__c` Apex trigger.
 5. Scheduled Flows and Batch/Schedulable Apex handle separate notification jobs to avoid duplicate emails.
-6. All 5 roles/profiles are configured and tested by swapping assignments on the secondary Developer Edition user licence.
-
-## Build Schedule & Review Checkpoints
-- **Nov 26 – Dec 21:** Requirement analysis, spec-gap review, and proposal preparation (Done)
-- **Dec 22 (Day 1):** Developer Org setup, Data Model, relationships, seed data
-- **Dec 23 (Day 2):** Validation Rules, Record Types, Page Layouts, Lightning App
-- **Dec 24 (Day 3 — Review 1):** Security (OWD, Roles, Profiles) + Schema Builder demo
-- **Dec 25 (Day 4):** Screen Flows and Record-Triggered Flows
-- **Dec 26 (Day 5):** Email templates and Scheduled Flows
-- **Dec 27 (Day 6):** Apex Trigger, Batch Apex, Schedulable Apex, and Test Classes
-- **Dec 28 (Day 7 — Review 2):** LWCs Part 1 (`restaurantDashboard`, `orderManagement`) + Automation/Apex demo
-- **Dec 29 (Day 8):** LWCs Part 2 (`paymentComponent`, `deliveryComponent`) + App Page
-- **Dec 30 (Day 9):** 6 Reports, 6-widget Dashboard, end-to-end QA
-- **Dec 31 (Day 10 — Review 3):** Final SFDX sync to GitHub, screenshots, and walkthrough
+6. Because Developer Edition orgs typically include 2 active full Salesforce user licences, all 5 roles and profiles will be created and tested by switching assignments on the secondary user.
