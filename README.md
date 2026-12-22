@@ -1,2 +1,14 @@
 # SALESFORCE-DEVELOPMENT-INTERNSHIP
-Projects and assignments completed during the 6-month Salesforce Administration &amp; Development internship at SURE Trust.
+
+Projects and assignments completed during the 6-month Salesforce Administration & Development internship at SURE ProEd (SURE Trust).
+
+**Intern:** Pratham Zodape (G3 Salesforce)  
+**GitHub:** [@Rhythmz7](https://github.com/Rhythmz7)
+
+## Projects
+
+### Final Project: Restaurant Order Management System
+- **Allotted:** November 26, 2026 | **Assigned By:** Sriram (Anusri Talent Solutions)
+- **Status:** Phase 1 (Requirements & Proposal) complete — Active 10-day build sprint (Dec 22–31, 2026)
+- **Project Folder:** [`Restaurant-Order-Management-System/`](./Restaurant-Order-Management-System/)
+- **Project Proposal:** [`Project_Proposal.md`](./Restaurant-Order-Management-System/docs/Project_Proposal.md)
