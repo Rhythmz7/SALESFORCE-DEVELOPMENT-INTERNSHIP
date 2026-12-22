@@ -9,6 +9,7 @@ Projects and assignments completed during the 6-month Salesforce Administration 
 
 ### Final Project: Restaurant Order Management System
 - **Allotted:** November 26, 2026 | **Assigned By:** Sriram (Anusri Talent Solutions)
-- **Status:** Phase 1 (Requirements & Proposal) complete — Active 10-day build sprint (Dec 22–31, 2026)
+- **Target Submission:** January 6–7, 2027
+- **Status:** Proposal & Scope Defined — Build in Progress
 - **Project Folder:** [`Restaurant-Order-Management-System/`](./Restaurant-Order-Management-System/)
 - **Project Proposal:** [`Project_Proposal.md`](./Restaurant-Order-Management-System/docs/Project_Proposal.md)
