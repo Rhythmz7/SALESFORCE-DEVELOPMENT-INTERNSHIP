@@ -1,4 +1,4 @@
-# Restaurant Order Management System (Salesforce)
+# Cuisino — Restaurant Order Management System (Salesforce)
 
 **Developer:** Pratham Zodape  
 **Program:** SURE ProEd (SURE Trust) — G3 Salesforce Internship  
@@ -6,10 +6,10 @@
 **Project Allotted:** November 26, 2026  
 **Target Submission:** January 6–7, 2027  
 **Repository:** https://github.com/Rhythmz7/SALESFORCE-DEVELOPMENT-INTERNSHIP  
-**Status:** Proposal & Architecture Defined — Implementation Planned
+**Status:** Proposal Submitted (Pending Approval) — Implementation Planned
 
 ## Objective
-Build an end-to-end Salesforce application to manage Restaurants, Customers, Menu Items, Orders, Tables, Chefs, Payments, and Deliveries using declarative configuration, role-based security, Flows, Apex automation, Lightning Web Components, and operational analytics.
+Build **Cuisino**, an end-to-end Salesforce application to manage Restaurants, Customers, Menu Items, Orders, Tables, Chefs, Payments, and Deliveries using declarative configuration, role-based security, Flows, Apex automation, Lightning Web Components, and operational analytics.
 
 ## Project Modules & Technical Scope
 - **Data Model & Relationships:** Standard objects `Account` (Restaurant) and `Contact` (Customer); custom objects `Chef__c`, `Menu_Item__c`, `Table__c`, `Order__c`, `Order_Item__c` (junction), `Payment__c`, and `Delivery__c` with all required 1:M relationships.
